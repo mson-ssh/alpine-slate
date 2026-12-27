@@ -1,20 +1,96 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fenix9 for More Screen V1 Privacy Policy</title>
-<style>body{font:16px/1.6 system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;color:#1c2733}h1{font-size:28px}h2{font-size:19px;margin-top:28px}</style></head><body>
-<h1>Fenix9 for More Screen V1 Privacy Policy</h1>
-<p>Effective December 27, 2026. Fenix9 for More Screen V1 is a watch face published by LukeVance.</p>
-<h2>Data that stays on your watch</h2>
-<p>Fenix9 for More Screen V1 reads the values you choose to display, such as steps, distance, floors, height climbed, calories, active minutes, weekly running and cycling distance, heart rate, stress, Body Battery, blood oxygen, breathing rate, sleep score, sleep and wake times, recovery time, VO2 max, race predictions, altitude, pressure, sensor temperature, weather, sunrise and sunset times, notification and alarm count and battery level. All of this is processed on your watch only. The app does not transmit it. Your settings, including the word you enter for the face, are saved on the watch and handled by the Connect IQ app when you change them there.</p>
-<h2>Data sent to process and confirm your purchase</h2>
-<p>The app contacts KiezelPay, our payment provider, and sends an app-specific device identifier, the part number of your watch, and technical details of the request such as its time and the library version. As with any internet connection, KiezelPay's servers may also receive your IP address. This is used to process and confirm your purchase.</p>
-<h2>Payments</h2>
-<p>Payments take place on the KiezelPay website. The app does not receive your card or PayPal login details. KiezelPay handles the information you enter there under its own <a href="https://kiezelpay.com/privacy">privacy policy</a>, and may make purchase records available to us.</p>
-<h2>What we do not do</h2>
-<p>The app contains no advertising and no analytics. We do not sell your data.</p>
-<h2>Removing your data</h2>
-<p>Uninstalling Fenix9 for More Screen V1 removes it from your watch. For questions about purchase records, or to request deletion, write to the address below.</p>
-<h2>Independent product</h2>
-<p>Fenix9 for More Screen V1 is not made, sponsored or endorsed by Garmin.</p>
-<h2>Contact</h2>
-<p><a href="mailto:mson.2206@gmail.com">mson.2206@gmail.com</a></p>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenix9 for More Screen V1: user manual</title>
+<meta name="description" content="How to read, change and unlock the Fenix9 for More Screen V1 watch face.">
+<style>
+:root{--ink:#14181d;--soft:#525c68;--line:#dde2e8;--red:#c8321f;--pale:#f4f6f8}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,.in{max-width:960px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}nav .in{display:flex;gap:22px;overflow-x:auto;white-space:nowrap}
+nav a{padding:13px 0;font-size:15px;color:var(--soft);text-decoration:none}nav a:hover,nav a:focus-visible{color:var(--ink)}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.1;letter-spacing:-.02em;margin:44px 0 10px}.lead{font-size:19px;color:var(--soft);max-width:60ch;margin:0 0 10px}
+section{padding:40px 0;border-top:1px solid var(--line)}h2{font-size:27px;line-height:1.2;letter-spacing:-.01em;margin:0 0 8px}h3{font-size:18px;margin:24px 0 4px}
+p{margin:0 0 14px;max-width:66ch}img{display:block;width:100%;height:auto}a{color:var(--red)}
+.two{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:center}
+.map{position:relative}.map b{position:absolute;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;background:var(--red);color:#fff;font-size:15px;line-height:28px;text-align:center;box-shadow:0 0 0 2px #fff}
+ol.key{list-style:none;counter-reset:k;margin:0;padding:0}ol.key li{counter-increment:k;padding:8px 0 8px 40px;position:relative;border-bottom:1px solid var(--line)}
+ol.key li:before{content:counter(k);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-size:14px;font-weight:700;line-height:26px;text-align:center}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px;margin:20px 0 8px}figure{margin:0}figcaption{font-size:15px;line-height:1.4;text-align:center;margin-top:8px}figcaption span{display:block;color:var(--soft);font-size:14px}
+.big{grid-template-columns:repeat(4,1fr)}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:600}
+ol.s{padding-left:22px;margin:0 0 14px}ol.s li{margin:0 0 8px;max-width:64ch}.note{background:var(--pale);border-radius:10px;padding:14px 18px;font-size:16px}.note p{margin:0}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 4px}
+footer{border-top:1px solid var(--line);padding:26px 0 50px;font-size:15px;color:var(--soft)}
+@media(max-width:760px){.big{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr;gap:26px}.map{max-width:420px;margin:0 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav aria-label="Contents"><div class="in"><a href="#start">Start</a><a href="#read">Read the face</a><a href="#change">Change it</a><a href="#color">Colors</a><a href="#hold">Hold for details</a><a href="#screens">Your screen</a><a href="#unlock">Unlock</a><a href="#help">Help</a></div></nav>
+<main>
+<h1>Fenix9 for More Screen V1</h1>
+<p class="lead">User manual. How to read the face, make it yours, and unlock it.</p>
+
+<section id="start"><h2>Start</h2>
+<ol class="s"><li>Install the face from the Connect IQ Store and keep your phone connected to your watch.</li>
+<li>Choose it in the list of watch faces on your watch.</li>
+<li>Use everything free for 3 hours. After that the watch shows a code: see <a href="#unlock">Unlock</a>.</li></ol></section>
+
+<section id="read"><h2>Read the face</h2>
+<p>Places 1 to 6 can each show another value, or nothing at all.</p>
+<div class="two"><div class="map"><img src="img/mono.webp" width="720" height="720" alt="The watch face with nine numbered parts"><b style="left:7%;top:52%">1</b><b style="left:93%;top:52%">2</b><b style="left:11%;top:75%">3</b><b style="left:89%;top:75%">4</b><b style="left:76%;top:37%">5</b><b style="left:39%;top:91%">6</b><b style="left:20%;top:50%">7</b><b style="left:25%;top:22%">8</b><b style="left:21%;top:10%">9</b></div>
+<ol class="key"><li>Left gauge: Body Battery</li><li>Right gauge: steps towards your goal</li><li>Bottom left: altitude</li><li>Bottom right: steps</li><li>Round dial: seconds. With seconds off it shows a value</li><li>Bottom: heart rate</li><li>Side word: up to 8 letters or numbers of your own</li><li>Date and battery. The battery turns red at 15% and below</li><li>Days of the week, with an arrow under today</li></ol></div>
+<p style="margin-top:22px">Two dashes mean the watch has no value yet, or has no sensor for it.</p></section>
+
+<section id="change"><h2>Change it</h2>
+<div class="two"><div class="map"><img src="img/edit.webp" width="420" height="420" alt="The settings on the watch, with the left gauge marked"></div>
+<div><h3>On the watch</h3>
+<ol class="s"><li>Open the list of watch faces, pick this one and open its settings. The name of that menu differs between watches.</li>
+<li>Tap the place you want to change. With buttons: UP and DOWN go from place to place, START opens it.</li>
+<li>Choose a group, then a value. <strong>Hidden</strong> empties the place.</li>
+<li>Go on to <strong>More</strong> for colors, time and date, details and the side word.</li></ol>
+<h3>On the phone</h3>
+<p>Open the Connect IQ app, choose this face among the faces of your watch, and open Settings. The same choices are there.</p></div></div>
+<h3>What you will find under More</h3>
+<table><tr><th>Setting</th><th>What it does</th></tr>
+<tr><td>Digit style</td><td>Hours solid or outlined</td></tr>
+<tr><td>Hour format, leading zero</td><td>12 or 24 hours, 07 or 7</td></tr>
+<tr><td>Date style</td><td>Automatic, day first, month first, or numbers</td></tr>
+<tr><td>Seconds</td><td>When looking, always, or off. Always works on MIP screens and uses more battery</td></tr>
+<tr><td>Second time zone</td><td>The zone used by the value of the same name</td></tr>
+<tr><td>Rows show</td><td>Icons or short text labels</td></tr>
+<tr><td>Rock background</td><td>On or off</td></tr>
+<tr><td>Wrist raise effect, Hold for details</td><td>On or off, on AMOLED screens</td></tr>
+<tr><td>Always-on</td><td>Time and date only, or the full view, on AMOLED screens</td></tr>
+<tr><td>Distance and temperature unit</td><td>As the watch, or your own choice</td></tr></table></section>
+
+<section id="color"><h2>Colors</h2>
+<p>Pick one of 11 themes, then change any part of it. Every part follows the theme until you give it a color of its own.</p>
+<div class="g"><figure><img src="img/ice.webp" alt=""><figcaption>Ice blue</figcaption></figure><figure><img src="img/orange.webp" alt=""><figcaption>Orange</figcaption></figure><figure><img src="img/green.webp" alt=""><figcaption>Green</figcaption></figure><figure><img src="img/violet.webp" alt=""><figcaption>Purple</figcaption></figure><figure><img src="img/mix.webp" alt=""><figcaption>Black and white<span>with pink minutes</span></figcaption></figure></div>
+<p>Parts you can color: hours, minutes, side gauges, side word, seconds dial, labels, values, and the details shown when you hold.</p>
+<p><strong>A color of your own:</strong> on the phone, type its code, for example 808000, as Custom color 1 or 2. Then choose Custom 1 or Custom 2 for a part. A color too dark to see is not used.</p></section>
+
+<section id="hold"><h2>Hold for details</h2>
+<p>On an AMOLED touch screen, hold a finger on a value. Its history appears for 4 seconds in a color that stands out from your theme.</p>
+<div class="g big"><figure><img src="img/tim.webp" alt=""><figcaption>Heart rate<span>the last 6 hours</span></figcaption></figure><figure><img src="img/buoc.webp" alt=""><figcaption>Steps<span>7 days and your goal</span></figcaption></figure><figure><img src="img/troi.webp" alt=""><figcaption>Hold the time<span>weather, sunrise or sunset</span></figcaption></figure><figure><img src="img/pin.webp" alt=""><figcaption>Hold the date row<span>battery and days left</span></figcaption></figure></div>
+<p>Body Battery, altitude and stress show 12 hours. Wind shows a compass. A value without history shows its number and unit.</p></section>
+
+<section id="screens"><h2>Your screen</h2>
+<div class="two"><div class="map" style="max-width:300px"><img src="img/raise.webp" width="360" height="360" alt="The face opens from the round dial when the wrist is raised"></div>
+<div><h3>AMOLED</h3><p>Raise your wrist and the face opens from the round dial. At rest, a dim outline of the time stays on if always-on is enabled on your watch. The first Venu has no opening effect.</p>
+<h3>MIP</h3><p>The whole face is always visible. While you are not looking, the round dial shows a value instead of the seconds, unless you set seconds to Always. Watches with less memory leave out the rock background.</p></div></div></section>
+
+<section id="unlock"><h2>Unlock</h2>
+<p>The face costs $1.99, paid once. There is no subscription.</p>
+<ol class="s"><li>After 3 free hours a code appears on your watch.</li><li>On your phone or computer, open <a href="https://kzl.io/code">kzl.io/code</a> and enter the code.</li><li>Pay through KiezelPay. Keep your phone connected: the watch unlocks in about 5 minutes.</li></ol>
+<div class="note"><p>Bought it, but the code is still there? Check that your phone is connected to the internet and to your watch, then wait a few minutes. Still locked: write to us with the e-mail address you paid with.</p></div></section>
+
+<section id="help"><h2>Help</h2>
+<details><summary>A value shows two dashes</summary><p>Your watch may not have that sensor, or has not measured yet. Weather needs a connected phone. Choose another value for the place if it stays empty.</p></details>
+<details><summary>Holding a value does nothing</summary><p>It needs an AMOLED touch screen that reports a long press to watch faces. Also check that Hold for details is on, under More.</p></details>
+<details><summary>I cannot change the side word on my watch</summary><p>A few older watches have no keyboard for watch faces. Change it in the Connect IQ app on your phone.</p></details>
+<details><summary>The date is in the wrong order</summary><p>Under More, Time and date, choose another date style.</p></details>
+<details><summary>Which language does it use?</summary><p>The settings and the letters of the weekdays follow your watch, in 15 languages.</p></details>
+<p style="margin-top:22px">Something else? Write to <a href="mailto:mson.2206@gmail.com">mson.2206@gmail.com</a>. Tell us the model of your watch.</p></section>
+</main>
+<footer><div class="in"><a href="privacy.html">Privacy policy</a><br>Pictures show sample values. Fenix9 for More Screen V1 is an independent product, not made, sponsored or endorsed by Garmin.</div></footer>
 </body></html>
